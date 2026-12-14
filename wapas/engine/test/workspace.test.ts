@@ -324,6 +324,20 @@ import { auditBankReply } from "../src/bank_reply.ts";
       ["2026-01-20", null, null, "bank_policy"],
     ]);
   });
+  it("2017 capped window: the bank returns the loss minus your Table 1 share, not the share itself", () => {
+    // ₹20,000 is the one savings-account loss where both readings give ₹10,000, so test around it.
+    for (const [accountType, lossRupees, backRupees] of [
+      ["savings", 5000, 0], ["savings", 25000, 15000], ["savings", 60000, 50000], ["bsbd", 25000, 20000],
+    ] as const) {
+      const facts = one("2026", "third_party", { accountType }) as unknown as { transactions: { amountPaise: number }[] };
+      facts.transactions[0].amountPaise = lossRupees * 100;
+      const capped = waitingCost(facts as never, "2026-01-11T10:00:00+05:30")!.steps.find(s => s.basis === "limited_liability")!;
+      assert.equal(capped.backPaise, backRupees * 100, `${accountType} ₹${lossRupees}`);
+      const reported = assess({ ...(facts as object), reportedToBankAt: "2026-01-16T10:00:00+05:30" } as never, "2026-01-16T12:00:00+05:30");
+      const path = reported.pathways.find(p => p.kind === "limited_liability")!;
+      assert.equal(path.amountPaise, capped.backPaise, `the ladder agrees with the pathway: ${accountType} ₹${lossRupees}`);
+    }
+  });
   it("2027 coerced payment: compensation until day 5, then nothing", () => {
     const w = waitingCost(one("2027", "customer", { customerAction: "coerced" }), "2027-01-11T10:00:00+05:30")!;
     assert.deepEqual(w.pending, ["bank", "ncrp"]);

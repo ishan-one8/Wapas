@@ -574,11 +574,12 @@ export function moneyBack(a: Assessment, facts: CaseFacts): Omit<WaitStep, "from
     for (const id of p.txnIds) if (!covered.has(id)) { covered.add(id); back += byTxn.get(id) ?? 0; }
     basis = "zero_liability"; cite ||= p.cite;
   }
-  for (const p of a.pathways.filter(p => p.kind === "limited_liability" && live(p) && p.amountPaise !== undefined)) {
+  // Table 1 caps the customer's share (liabilityCapPaise); the bank returns the rest of the loss.
+  for (const p of a.pathways.filter(p => p.kind === "limited_liability" && live(p) && p.liabilityCapPaise !== undefined)) {
     const ids = p.txnIds.filter(id => !covered.has(id));
     if (!ids.length) continue;
     ids.forEach(id => covered.add(id));
-    back += Math.max(0, ids.reduce((s, id) => s + (byTxn.get(id) ?? 0), 0) - (p.amountPaise ?? 0));
+    back += Math.max(0, ids.reduce((s, id) => s + (byTxn.get(id) ?? 0), 0) - p.liabilityCapPaise!);
     if (basis === "none") { basis = "limited_liability"; cite = p.cite; }
   }
   const comp = a.pathways.find(p => p.kind === "compensation" && (p.status === "likely" || p.status === "conditional")
