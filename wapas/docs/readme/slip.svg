@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="t d">
+<title id="t">Wapas: your money has a deadline</title>
+<desc id="d">A case slip prints from a slot. A ₹25,000 UPI debit at 10:00 on 9 Dec 2026, reported to 1930 and the bank in time. Under the RBI 2017 circular, para 6(b), the customer's share is ₹0; the bank must reverse by 23 Dec and resolve by 10 Mar 2027. The 1930 acknowledgement number is still missing.</desc>
+<style>
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13.5px; fill: #14251f; }
+  .b { font-weight: 700; } .red { fill: #8f2d1f; font-weight: 700; }
+  .dash { stroke: #14251f; stroke-opacity: .35; stroke-dasharray: 3 4; }
+  .feed { animation: feed 2.4s steps(22, end) .5s both; }
+  .stamp { transform-box: fill-box; transform-origin: 50% 50%; animation: stamp .5s cubic-bezier(.2,.9,.3,1.3) 3.05s both; }
+  .rise { animation: rise .8s cubic-bezier(.2,.8,.2,1) both; }
+  .rise2 { animation: rise .8s cubic-bezier(.2,.8,.2,1) .15s both; }
+  .rise3 { animation: rise .8s cubic-bezier(.2,.8,.2,1) .3s both; }
+  @keyframes feed { from { transform: translateY(-483px); } to { transform: none; } }
+  @keyframes stamp { from { opacity: 0; transform: scale(1.9); } to { opacity: 1; transform: none; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .feed, .stamp, .rise, .rise2, .rise3 { animation: none; } }
+</style>
+<defs>
+  <clipPath id="card"><rect width="1200" height="660" rx="28"/></clipPath>
+  <clipPath id="below"><rect x="712" y="92" width="416" height="660"/></clipPath>
+  <linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#215f45"/><stop offset="1" stop-color="#0e281e"/></linearGradient>
+  <filter id="lift" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#14251f" flood-opacity=".22"/></filter>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1200" height="660" fill="#f5f4ec"/>
+  <rect x="620" width="580" height="660" fill="#e2ebc7"/>
+  <g stroke="#174b3a" stroke-opacity=".07"><line x1="640" y1="0" x2="640" y2="660"/><line x1="668" y1="0" x2="668" y2="660"/><line x1="696" y1="0" x2="696" y2="660"/><line x1="724" y1="0" x2="724" y2="660"/><line x1="752" y1="0" x2="752" y2="660"/><line x1="780" y1="0" x2="780" y2="660"/><line x1="808" y1="0" x2="808" y2="660"/><line x1="836" y1="0" x2="836" y2="660"/><line x1="864" y1="0" x2="864" y2="660"/><line x1="892" y1="0" x2="892" y2="660"/><line x1="920" y1="0" x2="920" y2="660"/><line x1="948" y1="0" x2="948" y2="660"/><line x1="976" y1="0" x2="976" y2="660"/><line x1="1004" y1="0" x2="1004" y2="660"/><line x1="1032" y1="0" x2="1032" y2="660"/><line x1="1060" y1="0" x2="1060" y2="660"/><line x1="1088" y1="0" x2="1088" y2="660"/><line x1="1116" y1="0" x2="1116" y2="660"/><line x1="1144" y1="0" x2="1144" y2="660"/><line x1="1172" y1="0" x2="1172" y2="660"/><line x1="1200" y1="0" x2="1200" y2="660"/><line x1="620" y1="0" x2="1200" y2="0"/><line x1="620" y1="28" x2="1200" y2="28"/><line x1="620" y1="56" x2="1200" y2="56"/><line x1="620" y1="84" x2="1200" y2="84"/><line x1="620" y1="112" x2="1200" y2="112"/><line x1="620" y1="140" x2="1200" y2="140"/><line x1="620" y1="168" x2="1200" y2="168"/><line x1="620" y1="196" x2="1200" y2="196"/><line x1="620" y1="224" x2="1200" y2="224"/><line x1="620" y1="252" x2="1200" y2="252"/><line x1="620" y1="280" x2="1200" y2="280"/><line x1="620" y1="308" x2="1200" y2="308"/><line x1="620" y1="336" x2="1200" y2="336"/><line x1="620" y1="364" x2="1200" y2="364"/><line x1="620" y1="392" x2="1200" y2="392"/><line x1="620" y1="420" x2="1200" y2="420"/><line x1="620" y1="448" x2="1200" y2="448"/><line x1="620" y1="476" x2="1200" y2="476"/><line x1="620" y1="504" x2="1200" y2="504"/><line x1="620" y1="532" x2="1200" y2="532"/><line x1="620" y1="560" x2="1200" y2="560"/><line x1="620" y1="588" x2="1200" y2="588"/><line x1="620" y1="616" x2="1200" y2="616"/><line x1="620" y1="644" x2="1200" y2="644"/></g>
+  <circle cx="920" cy="330" r="250" fill="none" stroke="#174b3a" stroke-opacity=".16" stroke-dasharray="2 6"/>
+  <circle cx="920" cy="330" r="330" fill="none" stroke="#174b3a" stroke-opacity=".1"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="659" rx="27.5" fill="none" stroke="#14251f" stroke-opacity=".1"/>
+
+<g class="rise">
+  <svg x="64" y="58" width="52" height="52" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="17" fill="url(#wg)"/>
+    <g transform="translate(4 2.5)">
+      <path d="M39.4 34C44.5 16 37 9.5 28 10.5 23.5 11 20.5 13 18.6 16" fill="none" stroke="#f4f6e3" stroke-width="4.4" stroke-linecap="round"/>
+      <path d="M12.6 20.6 15.2 11.4 23.4 16.4Z" fill="#f4f6e3" stroke="#f4f6e3" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M13 31 19.5 49 26.5 36 33.5 49 40 31" fill="none" stroke="#d1f65c" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <text x="130" y="84" font-family="'Helvetica Neue', Helvetica, Arial, 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif" font-weight="800" font-size="28" letter-spacing="-.8" fill="#14251f">Wapas</text>
+  <text x="130" y="106" font-family="'Helvetica Neue', Helvetica, Arial, 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif" font-size="14.5" fill="#14251f" fill-opacity=".62">वापस · Hindi for “back”</text>
+</g>
+<g class="rise2" font-family="'Helvetica Neue', Helvetica, Arial, 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif" font-weight="800" fill="#14251f" letter-spacing="-2.6">
+  <text x="60" y="246" font-size="72">Your money</text>
+  <text x="60" y="322" font-size="72">has a deadline.</text>
+</g>
+<g class="rise3" font-family="'Helvetica Neue', Helvetica, Arial, 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif" font-size="19" fill="#14251f" fill-opacity=".8">
+  <text x="64" y="384">After UPI or card fraud, RBI rules give you a</text>
+  <text x="64" y="412">few days to report it. Wapas counts those days,</text>
+  <text x="64" y="440">names the paragraph and drafts what you send,</text>
+  <text x="64" y="468">in English and हिन्दी.</text>
+  <rect x="64" y="510" width="232" height="50" rx="25" fill="#8f2d1f"/>
+  <text x="180" y="541" text-anchor="middle" font-weight="700" font-size="17" fill="#fff" fill-opacity="1">Money just left? Call 1930</text>
+  <text x="314" y="541" font-size="16" fill-opacity=".7">or cybercrime.gov.in</text>
+</g>
+
+<rect x="698" y="62" width="444" height="44" rx="16" fill="#174b3a"/>
+<rect x="698" y="62" width="444" height="10" rx="5" fill="#ffffff" fill-opacity=".12"/>
+<rect x="722" y="86" width="396" height="9" rx="4.5" fill="#0b1a14"/>
+<g clip-path="url(#below)">
+  <g class="feed">
+    <path d="M742 96 H1098 V569 L1092 576 L1086 569 L1080 576 L1074 569 L1068 576 L1062 569 L1056 576 L1050 569 L1044 576 L1038 569 L1032 576 L1026 569 L1020 576 L1014 569 L1008 576 L1002 569 L996 576 L990 569 L984 576 L978 569 L972 576 L966 569 L960 576 L954 569 L948 576 L942 569 L936 576 L930 569 L924 576 L918 569 L912 576 L906 569 L900 576 L894 569 L888 576 L882 569 L876 576 L870 569 L864 576 L858 569 L852 576 L846 569 L840 576 L834 569 L828 576 L822 569 L816 576 L810 569 L804 576 L798 569 L792 576 L786 569 L780 576 L774 569 L768 576 L762 569 L756 576 L750 569 L744 576 L742 569 Z" fill="#fffdf6" filter="url(#lift)"/>
+    <text x="768" y="128" class="m b" font-size="16">WAPAS · वापस</text><text x="1072" y="128" class="m" text-anchor="end" opacity=".6">CASE SLIP</text>
+    <text x="768" y="148" class="m" font-size="11.5" opacity=".55">sample case · as of 10 Dec 2026, 12:00</text>
+    <line x1="768" x2="1072" y1="166" y2="166" class="dash"/>
+    <text x="768" y="194" class="m">UPI debit</text><text x="1072" y="198" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif" font-weight="800" font-size="34" letter-spacing="-1" fill="#14251f">₹25,000</text>
+    <text x="768" y="228" class="m">Debited</text><text x="1072" y="228" class="m" text-anchor="end">Wed 9 Dec · 10:00</text>
+    <text x="768" y="251" class="m">Bank alert</text><text x="1072" y="251" class="m" text-anchor="end">10:00</text>
+    <line x1="768" x2="1072" y1="269" y2="269" class="dash"/>
+    <text x="768" y="291" class="m">Called 1930</text><text x="1072" y="291" class="m" text-anchor="end">9 Dec · 10:20  ✓</text>
+    <text x="768" y="314" class="m">Told the bank</text><text x="1072" y="314" class="m" text-anchor="end">10 Dec · 11:00  ✓</text>
+    <text x="768" y="337" class="m">1930 ack. number</text><text x="1072" y="337" class="m red" text-anchor="end">missing</text>
+    <line x1="768" x2="1072" y1="355" y2="355" class="dash"/>
+    <text x="768" y="377" class="m">Rules</text><text x="1072" y="377" class="m" text-anchor="end">RBI circular, 2017</text>
+    <text x="768" y="400" class="m">Your share</text><text x="1072" y="400" class="m b" text-anchor="end">₹0 · para 6(b)</text>
+    <text x="768" y="423" class="m">Report by</text><text x="1072" y="423" class="m" text-anchor="end">14 Dec  ✓ met</text>
+    <text x="768" y="446" class="m">Bank reverses by</text><text x="1072" y="446" class="m" text-anchor="end">23 Dec</text>
+    <text x="768" y="469" class="m">Bank resolves by</text><text x="1072" y="469" class="m" text-anchor="end">10 Mar 2027</text>
+    <line x1="768" x2="1072" y1="487" y2="487" class="dash"/>
+    <text x="920" y="509" class="m" font-size="11.5" text-anchor="middle" opacity=".6">The bank decides. Wapas shows the rule.</text>
+    <g fill="#14251f"><rect x="768" y="525" width="2" height="34"/><rect x="775" y="525" width="3" height="34"/><rect x="782" y="525" width="2" height="34"/><rect x="787" y="525" width="2" height="34"/><rect x="793" y="525" width="1" height="34"/><rect x="797" y="525" width="3" height="34"/><rect x="803" y="525" width="1" height="34"/><rect x="809" y="525" width="3" height="34"/><rect x="816" y="525" width="3" height="34"/><rect x="824" y="525" width="2" height="34"/><rect x="830" y="525" width="1" height="34"/><rect x="835" y="525" width="2" height="34"/><rect x="840" y="525" width="1" height="34"/><rect x="846" y="525" width="1" height="34"/><rect x="850" y="525" width="3" height="34"/><rect x="858" y="525" width="2" height="34"/><rect x="865" y="525" width="3" height="34"/><rect x="872" y="525" width="2" height="34"/><rect x="877" y="525" width="2" height="34"/><rect x="883" y="525" width="1" height="34"/><rect x="887" y="525" width="3" height="34"/><rect x="893" y="525" width="1" height="34"/><rect x="899" y="525" width="3" height="34"/><rect x="906" y="525" width="3" height="34"/><rect x="914" y="525" width="2" height="34"/><rect x="920" y="525" width="1" height="34"/><rect x="925" y="525" width="2" height="34"/><rect x="930" y="525" width="1" height="34"/><rect x="936" y="525" width="1" height="34"/><rect x="940" y="525" width="3" height="34"/><rect x="948" y="525" width="2" height="34"/><rect x="955" y="525" width="3" height="34"/><rect x="962" y="525" width="2" height="34"/><rect x="967" y="525" width="2" height="34"/><rect x="973" y="525" width="1" height="34"/><rect x="977" y="525" width="3" height="34"/><rect x="983" y="525" width="1" height="34"/><rect x="989" y="525" width="3" height="34"/><rect x="996" y="525" width="3" height="34"/><rect x="1004" y="525" width="2" height="34"/><rect x="1010" y="525" width="1" height="34"/><rect x="1015" y="525" width="2" height="34"/><rect x="1020" y="525" width="1" height="34"/><rect x="1026" y="525" width="1" height="34"/><rect x="1030" y="525" width="3" height="34"/><rect x="1038" y="525" width="2" height="34"/><rect x="1045" y="525" width="3" height="34"/><rect x="1052" y="525" width="2" height="34"/><rect x="1057" y="525" width="2" height="34"/><rect x="1063" y="525" width="1" height="34"/><rect x="1067" y="525" width="3" height="34"/></g>
+  </g>
+</g>
+<g transform="translate(930 529) rotate(5)">
+  <g class="stamp">
+    <rect width="200" height="70" rx="12" fill="#d1f65c" stroke="#174b3a" stroke-width="3"/>
+    <rect x="6" y="6" width="188" height="58" rx="8" fill="none" stroke="#174b3a" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="100" y="35" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, 'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', sans-serif" font-weight="800" font-size="24" letter-spacing="1" fill="#174b3a">ON TIME</text>
+    <text x="100" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#174b3a">your share ₹0 · para 6(b)</text>
+  </g>
+</g>
+<text x="648" y="636" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#174b3a" fill-opacity=".7">printed by the rule engine · sample case</text>
+</svg>
